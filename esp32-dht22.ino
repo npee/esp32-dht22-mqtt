@@ -9,8 +9,8 @@
 DHT dht(DHTPIN, DHTTYPE);
 
 // Wi-Fi
-const char* ssid = "WIFI_SSID";
-const char* pass = "WIFI_PASS";
+const char* ssid = WIFI_SSID;
+const char* pass = WIFI_PASS;
 
 // MQTT (NAS)
 const char* mqtt_host = "192.168.1.3";
